@@ -1,0 +1,22 @@
+{
+  "brand": "StudentMarket",
+  "tagline": "Secondary goods marketplace for youth",
+  "nav": {
+    "home": "Home",
+    "catalog": "Catalog",
+    "free": "Free zone",
+    "exchange": "Exchange",
+    "wanted": "Wanted",
+    "cart": "Cart",
+    "login": "Log in",
+    "register": "Sign up"
+  },
+  "home": {
+    "ctaCatalog": "Browse catalog",
+    "ctaSell": "Start selling",
+    "hint": "Sell · Buy · Exchange · Rent · Free"
+  },
+  "auth": {
+    "minAge": "Minimum age — 16"
+  }
+}

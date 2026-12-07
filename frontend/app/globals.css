@@ -1,0 +1,50 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #f4f2ed;
+  --fg: #101010;
+  --accent: #c9fa45;
+  --accent-2: #a78bfa;
+  --coral: #ff7959;
+}
+
+.dark {
+  --bg: #101010;
+  --fg: #f4f2ed;
+  --accent: #c9fa45;
+  --accent-2: #a78bfa;
+  --coral: #ff7959;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--bg);
+  color: var(--fg);
+  font-family: var(--font-body), system-ui, sans-serif;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+.bento {
+  border: 3px solid #101010;
+  border-radius: 1.25rem;
+  box-shadow: 4px 4px 0 0 #101010;
+}
+
+.dark .bento {
+  border-color: #f4f2ed;
+  box-shadow: 4px 4px 0 0 #f4f2ed;
+}

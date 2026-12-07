@@ -1,0 +1,22 @@
+{
+  "brand": "StudentMarket",
+  "tagline": "Yoshlar uchun ikkilamchi marketplace",
+  "nav": {
+    "home": "Bosh sahifa",
+    "catalog": "Katalog",
+    "free": "Bepul zona",
+    "exchange": "Almashish",
+    "wanted": "Qidirilmoqda",
+    "cart": "Savatcha",
+    "login": "Kirish",
+    "register": "Ro‘yxatdan o‘tish"
+  },
+  "home": {
+    "ctaCatalog": "Katalogni ochish",
+    "ctaSell": "Sotishni boshlash",
+    "hint": "Sotish · Xarid · Almashish · Ijara · Bepul"
+  },
+  "auth": {
+    "minAge": "Minimal yosh — 16"
+  }
+}
